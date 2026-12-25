@@ -24,10 +24,13 @@ def hello_world(r):
     return HttpResponse("<h1>Hello, world!</h1>")
 
 
+def new_year(r):
+    return HttpResponse(f"🎄Happy New Year!🎄\n"
+                        f"🥂🥂🎁🎁❄️❄️🎉🎉")
 
 
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('hello/', hello_world),
-    
+    path('new_year/', new_year),
 ]
